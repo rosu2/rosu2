@@ -9,5 +9,6 @@ Independent AI-assisted research and software development in Japan. My work focu
 - [CUT Family B](https://github.com/rosu2/partition-games-family-b) — proof, sharpness, complete Lean formalization; [Zenodo v3](https://doi.org/10.5281/zenodo.25488977).
 - [Misère Kotzig's Nim](https://github.com/rosu2/kotzig-misere-lean) — a formalized preperiod/period result.
 - [Lunar squares, OEIS A202174](https://github.com/rosu2/lunar-squares-a202174) — 2,002 published values and reproducibility package.
+- [Toroidal queens, 23 × 23](https://github.com/rosu2/tq23-independent-domination-lean) — independent domination number 12, Lean proof and independent kernel replay.
 
 See each project's source, verification scope, prior-work attribution, and rights statement. Public mathematical research is not necessarily open-source software or peer-reviewed. AI contributions are documented in the original works.
